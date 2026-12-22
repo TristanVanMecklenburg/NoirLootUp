@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: |cffcc99ffNoirLootUp|r
+## IconTexture: Interface\Buttons\UI-GroupLoot-Dice-Up
+## Notes: A dark gothic frame for the loot roll window plus a class-coloured level-up banner in WoW Forever.
+## Author: Tristan_van_Mecklenburg
+## Version: 0.27.5
+## SavedVariables: NoirLootUpDB
+
+NoirLootUp.lua
